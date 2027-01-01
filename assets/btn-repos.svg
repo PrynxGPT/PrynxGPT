@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 42" width="212" height="42" role="img" aria-label="Explore Repositories on GitHub">
+  <rect x="0.5" y="0.5" width="211" height="41" rx="10" fill="#0d1e18" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="22" cy="21" r="4" fill="#34d399"/>
+  <text x="36" y="25.5" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="12.5" font-weight="600" fill="#ecfdf5">Explore Repos</text>
+  <path d="M180 21 H194 M189 16 L194 21 L189 26" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

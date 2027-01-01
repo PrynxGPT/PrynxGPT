@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-label="Prynx profile bento dashboard: Dossier, Security Domains, Arsenal, and Workspace">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+      .card { fill: #111318; stroke: #232833; stroke-width: 1; }
+      .tile { fill: #161922; stroke: #252b38; stroke-width: 1; }
+      .dash-tile { fill: #13161e; stroke: #2f3645; stroke-width: 1; stroke-dasharray: 4 3; }
+
+      .k { font-size: 11px; fill: #64748b; letter-spacing: 0.9px; font-weight: 600; }
+      .v { font-size: 13px; fill: #e2e8f0; font-weight: 500; }
+      .hdr { font-size: 11px; fill: #94a3b8; letter-spacing: 1.4px; font-weight: 600; }
+      .dom-t { font-size: 13px; fill: #f1f5f9; font-weight: 700; }
+      .dom-s { font-size: 11px; fill: #94a3b8; }
+      .tool-t { font-size: 13px; fill: #f8fafc; font-weight: 600; }
+      .tool-s { font-size: 10.5px; fill: #64748b; }
+
+      .pulse { animation: softPulse 2.6s ease-in-out infinite; }
+      .pulse-delay { animation: softPulse 2.6s ease-in-out 1.3s infinite; }
+
+      @keyframes softPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .pulse-delay { animation: none !important; }
+      }
+    </style>
+
+    <clipPath id="bento-clip">
+      <rect x="0" y="0" width="900" height="462" rx="18"/>
+    </clipPath>
+
+    <pattern id="bento-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#1b202b"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#bento-clip)">
+    <!-- Canvas -->
+    <rect width="900" height="462" fill="#09090b"/>
+    <rect width="900" height="462" fill="url(#bento-dots)" opacity="0.7"/>
+
+    <!-- ==================== CARD 01: DOSSIER ==================== -->
+    <rect class="card" x="18" y="18" width="290" height="234" rx="14"/>
+    <circle cx="38" cy="42" r="3.5" fill="#10b981"/>
+    <text x="50" y="46" class="mono hdr">01 // DOSSIER</text>
+    <line x1="34" y1="58" x2="292" y2="58" stroke="#1e232e" stroke-width="1"/>
+
+    <text x="38" y="86" class="mono k">NAME</text>
+    <text x="116" y="86" class="sans v">Prynx</text>
+
+    <text x="38" y="114" class="mono k">OS</text>
+    <text x="116" y="114" class="sans v">Arch Linux</text>
+
+    <text x="38" y="142" class="mono k">ROLE</text>
+    <text x="116" y="142" class="sans v">Student</text>
+
+    <text x="38" y="170" class="mono k">MODE</text>
+    <rect x="114" y="154" width="98" height="22" rx="6" fill="#0d231b" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="163" y="169" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#34d399">Bug Hunter</text>
+
+    <text x="38" y="198" class="mono k">SHELL</text>
+    <text x="116" y="198" class="mono" font-size="12.5" fill="#cbd5e1">bash</text>
+
+    <text x="38" y="226" class="mono k">FOCUS</text>
+    <text x="116" y="226" class="mono" font-size="12" font-weight="600" fill="#fbbf24">Web · API · VAPT</text>
+
+    <!-- ==================== CARD 02: DOMAINS ==================== -->
+    <rect class="card" x="322" y="18" width="560" height="234" rx="14"/>
+    <circle cx="342" cy="42" r="3.5" fill="#f59e0b"/>
+    <text x="354" y="46" class="mono hdr">02 // SECURITY DOMAINS</text>
+    <text x="862" y="46" text-anchor="end" class="mono" font-size="10.5" fill="#475569">6 TRACKS</text>
+    <line x1="338" y1="58" x2="866" y2="58" stroke="#1e232e" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <rect class="tile" x="342" y="74" width="254" height="48" rx="9"/>
+    <rect x="342" y="84" width="3" height="28" rx="1.5" fill="#10b981"/>
+    <text x="358" y="95" class="sans dom-t">Web / API</text>
+    <text x="358" y="112" class="mono dom-s">OWASP Top 10 · REST · GraphQL</text>
+
+    <rect class="tile" x="608" y="74" width="254" height="48" rx="9"/>
+    <rect x="608" y="84" width="3" height="28" rx="1.5" fill="#f59e0b"/>
+    <text x="624" y="95" class="sans dom-t">Network</text>
+    <text x="624" y="112" class="mono dom-s">Enumeration · Exploitation</text>
+
+    <!-- Row 2 -->
+    <rect class="tile" x="342" y="131" width="254" height="48" rx="9"/>
+    <rect x="342" y="141" width="3" height="28" rx="1.5" fill="#a78bfa"/>
+    <text x="358" y="152" class="sans dom-t">Active Directory</text>
+    <text x="358" y="169" class="mono dom-s">Kerberos · LDAP · PrivEsc</text>
+
+    <rect class="tile" x="608" y="131" width="254" height="48" rx="9"/>
+    <rect x="608" y="141" width="3" height="28" rx="1.5" fill="#fb7185"/>
+    <text x="624" y="152" class="sans dom-t">Mobile</text>
+    <text x="624" y="169" class="mono dom-s">Android · iOS analysis</text>
+
+    <!-- Row 3 -->
+    <rect class="tile" x="342" y="188" width="254" height="48" rx="9"/>
+    <rect x="342" y="198" width="3" height="28" rx="1.5" fill="#38bdf8"/>
+    <text x="358" y="209" class="sans dom-t">Cloud</text>
+    <text x="358" y="226" class="mono dom-s">AWS · Azure · GCP</text>
+
+    <rect class="tile" x="608" y="188" width="254" height="48" rx="9"/>
+    <rect x="608" y="198" width="3" height="28" rx="1.5" fill="#34d399"/>
+    <text x="624" y="209" class="sans dom-t">Reporting</text>
+    <text x="624" y="226" class="mono dom-s">CVSS · PoC · Remediation</text>
+
+    <!-- ==================== CARD 03: ARSENAL ==================== -->
+    <rect class="card" x="18" y="266" width="528" height="178" rx="14"/>
+    <circle cx="38" cy="290" r="3.5" fill="#10b981"/>
+    <text x="50" y="294" class="mono hdr">03 // ARSENAL</text>
+    <text x="526" y="294" text-anchor="end" class="mono" font-size="10.5" fill="#475569">6 LOADED</text>
+    <line x1="34" y1="306" x2="530" y2="306" stroke="#1e232e" stroke-width="1"/>
+
+    <!-- Tool Tiles Row 1 -->
+    <rect class="tile" x="38" y="320" width="154" height="48" rx="9"/>
+    <circle cx="56" cy="344" r="4" fill="#10b981"/>
+    <text x="70" y="341" class="sans tool-t">Burp Suite</text>
+    <text x="70" y="357" class="mono tool-s">Web Proxy</text>
+
+    <rect class="tile" x="205" y="320" width="154" height="48" rx="9"/>
+    <circle cx="223" cy="344" r="4" fill="#f59e0b"/>
+    <text x="237" y="341" class="sans tool-t">Nmap</text>
+    <text x="237" y="357" class="mono tool-s">Net Recon</text>
+
+    <rect class="tile" x="372" y="320" width="154" height="48" rx="9"/>
+    <circle cx="390" cy="344" r="4" fill="#a78bfa"/>
+    <text x="404" y="341" class="sans tool-t">Nessus</text>
+    <text x="404" y="357" class="mono tool-s">Vuln Scanner</text>
+
+    <!-- Tool Tiles Row 2 -->
+    <rect class="tile" x="38" y="378" width="154" height="48" rx="9"/>
+    <circle cx="56" cy="402" r="4" fill="#fb7185"/>
+    <text x="70" y="399" class="sans tool-t">Metasploit</text>
+    <text x="70" y="415" class="mono tool-s">Exploit FW</text>
+
+    <rect class="tile" x="205" y="378" width="154" height="48" rx="9"/>
+    <circle cx="223" cy="402" r="4" fill="#38bdf8"/>
+    <text x="237" y="399" class="sans tool-t">BloodHound</text>
+    <text x="237" y="415" class="mono tool-s">AD Graph</text>
+
+    <rect class="tile" x="372" y="378" width="154" height="48" rx="9"/>
+    <circle cx="390" cy="402" r="4" fill="#34d399"/>
+    <text x="404" y="399" class="sans tool-t">FFUF</text>
+    <text x="404" y="415" class="mono tool-s">Web Fuzzer</text>
+
+    <!-- ==================== CARD 04: WORKSPACE ==================== -->
+    <rect class="card" x="560" y="266" width="322" height="178" rx="14"/>
+    <circle cx="580" cy="290" r="3.5" fill="#f59e0b"/>
+    <text x="592" y="294" class="mono hdr">04 // WORKSPACE</text>
+    <line x1="576" y1="306" x2="866" y2="306" stroke="#1e232e" stroke-width="1"/>
+
+    <!-- Workspace Tile 1 -->
+    <rect class="dash-tile" x="580" y="320" width="282" height="48" rx="9"/>
+    <text x="596" y="341" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">projects/</text>
+    <text x="596" y="357" class="mono tool-s">coming soon...</text>
+    <rect class="pulse" x="794" y="333" width="54" height="22" rx="6" fill="#291f0a" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="821" y="348" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#fbbf24">NEXT</text>
+
+    <!-- Workspace Tile 2 -->
+    <rect class="dash-tile" x="580" y="378" width="282" height="48" rx="9"/>
+    <text x="596" y="399" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">certs/</text>
+    <text x="596" y="415" class="mono tool-s">coming soon...</text>
+    <rect class="pulse-delay" x="794" y="391" width="54" height="22" rx="6" fill="#0d231b" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="821" y="406" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#34d399">WIP</text>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="899" height="461" rx="17.5" fill="none" stroke="#232833" stroke-width="1"/>
+</svg>
