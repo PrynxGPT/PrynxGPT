@@ -17,5 +17,5 @@
 </p>
 
 <p align="center">
-  <sub><code>Stay curious.But Hack ethically.</code></sub>
+  <sub><code>Stay curious.But yeah lo,Hack ethically.</code></sub>
 </p>
