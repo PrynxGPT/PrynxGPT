@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**PrynxGPT/PrynxGPT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm PrynxGPT 👋
 
-Here are some ideas to get you started:
+**Building, learning, and sharing one idea at a time.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Explore my repositories](https://github.com/PrynxGPT?tab=repositories)
+
+</div>
+
+---
+
+## About
+
+Welcome to my corner of GitHub. I use this space to explore ideas, work on projects, and share what I learn along the way.
+
+## Featured work
+
+I'm getting started—check back as projects take shape.
+
+## Let's connect
+
+- **GitHub:** [@PrynxGPT](https://github.com/PrynxGPT)
+
+---
+
+<div align="center">
+
+*Thanks for stopping by!*
+
+</div>
